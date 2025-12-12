@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz — Áudio Digital</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div data-include="header.html"></div>
+
+  <section class="quiz-intro">
+    <h2>🎉 Bem-vindo ao Desafio Multimídia!</h2>
+    <p>
+    Prepare-se para testar seus conhecimentos sobre <strong>áudio, vídeo, imagens e animações digitais</strong>.<br>
+    Este quiz foi feito para revisar os conceitos que você acabou de estudar e colocar em prática o que aprendeu.<br><br>
+    Quando estiver pronto, clique no botão abaixo e dê início à sua jornada de aprendizado interativo!
+    </p>
+
+    <button id="iniciar" class="btn iniciar-btn">Iniciar Quiz</button>
+  </section>
+
+  <section class="quiz-container hidden">
+    <h2 id="pergunta">Carregando...</h2>
+    <div id="opcoes" aria-live="polite"></div>
+
+    <div class="controls">
+      <button id="voltar" class="btn" type="button">Voltar</button>
+      <button id="proxima" class="btn" type="button" disabled>Próxima Pergunta</button>
+    </div>
+
+    <p id="resultado" aria-live="polite"></p>
+    <button id="reiniciar" type="button" class="btn">Reiniciar Quiz</button>
+  </section>
+
+  <div data-include="footer.html"></div>
+
+  <!-- Ordem correta: inclui header/footer, depois o script do quiz -->
+  <script src="js/include.js"></script>
+  <script defer src="js/quiz.js"></script>
+</body>
+</html>

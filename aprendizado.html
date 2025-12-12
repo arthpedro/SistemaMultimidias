@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Aprendizado — Sistema Multimídia</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/include.js"></script>
+</head>
+<body>
+
+<div data-include="header.html"></div>
+
+<section class="hero">
+  <h2>📚 Guia de Estudo – Sistemas de Multimídia</h2>
+  <p>Resumo dos principais conceitos para revisar antes do quiz final.</p>
+</section>
+
+<main class="content guia-estudo">
+  <p>
+    Bem-vindo ao material de apoio do nosso vídeo sobre <strong>Sistemas de Multimídia</strong>!<br>
+    Aqui você encontra um resumo direto dos principais conceitos que vão aparecer no quiz final.<br>
+    Use este texto para revisar o conteúdo enquanto assiste ao vídeo ou depois, para reforçar o aprendizado.
+  </p>
+
+  <!-- Áudio Digital -->
+  <div class="destaque">
+    <h2>🎧 1. Áudio Digital</h2>
+    <p>
+      O áudio digital é o som transformado em números, permitindo que o computador armazene, processe e reproduza sons com qualidade.
+      Para isso, ele faz pequenas medições do som várias vezes por segundo, chamadas <strong>amostras</strong>.
+    </p>
+    <p>
+      <strong>Taxa de amostragem:</strong> quantidade de amostras por segundo.<br>
+      Quanto maior, melhor a qualidade do áudio.
+    </p>
+    <ul>
+      <li><strong>Profundidade de bits:</strong> determina quantos níveis de volume podem ser gravados. 16 bits (padrão de CD) registram 65.536 variações; 24 bits oferecem ainda mais detalhe e faixa dinâmica.</li>
+      <li><strong>Formatos:</strong> WAV/AIFF preservam todo o sinal; MP3 e AAC usam compressão com perdas para reduzir tamanho; FLAC e ALAC comprimem sem perder qualidade.</li>
+      <li><strong>Pós-produção:</strong> etapas de edição, mixagem e masterização digital garantem equilíbrio entre vozes, música e efeitos antes da exportação.</li>
+    </ul>
+    <p>
+      Para podcasts e aulas gravadas, 44,1 kHz / 16 bits são suficientes; produções para vídeo normalmente usam 48 kHz para manter sincronia com a imagem.
+    </p>
+  </div>
+
+  <!-- MIDI -->
+  <div class="destaque">
+    <h3>🔸 MIDI</h3>
+    <p>
+      O MIDI não é áudio gravado. Ele funciona como uma <em>partitura digital</em>, contendo instruções de notas, instrumentos e tempo.<br>
+      Ou seja: <strong>MIDI = instruções musicais, não som real.</strong>
+    </p>
+    <p>
+      Sequenciadores, teclados controladores e softwares de aula utilizam MIDI para disparar instrumentos virtuais, sincronizar efeitos de luz e até controlar batidas em jogos rítmicos.
+    </p>
+    <ul>
+      <li><strong>Vantagens:</strong> arquivos muito leves, fácil edição (transpor, alterar andamento, trocar instrumentos) e sincronização precisa com outros meios.</li>
+      <li><strong>Limitações:</strong> o resultado depende da qualidade da biblioteca sonora utilizada; não transmite vozes nem ruídos reais.</li>
+      <li><strong>Aplicações comuns:</strong> produção musical, trilhas dinâmicas em jogos, teclados interativos em apresentações educacionais.</li>
+    </ul>
+  </div>
+
+  <!-- Imagens Digitais -->
+  <div class="destaque">
+    <h2>🖼️ 2. Imagens Digitais</h2>
+    <p>Existem dois tipos principais de imagens:</p>
+    <p>
+      <strong>Resolução:</strong> expressa em largura × altura (ex.: 1920×1080). Quanto mais pixels, mais detalhes na tela; para impressão observamos também a densidade em PPI (pixels por polegada).
+    </p>
+    <p>
+      <strong>Profundidade de cor:</strong> define quantos tons podem ser armazenados. Imagens de 8 bits exibem 256 níveis por canal; arquivos de 10 ou 12 bits oferecem gradientes suaves para fotografia e vídeo profissionais.
+    </p>
+    <h3>🟦 Imagem Matricial</h3>
+    <ul>
+      <li>Formada por pixels</li>
+      <li>Ex.: JPEG, PNG</li>
+      <li>Perde qualidade ao aumentar o zoom</li>
+    </ul>
+    <p>
+      Ideal para fotografias e texturas. JPEG utiliza compressão com perdas para reduzir o tamanho; PNG preserva transparências e detalhes, sendo útil para interfaces e imagens com áreas chapadas.
+    </p>
+    <h3>🟩 Imagem Vetorial</h3>
+    <ul>
+      <li>Formada por formas geométricas (linhas, curvas, equações)</li>
+      <li>Não perde qualidade ao ser ampliada</li>
+      <li>Ex.: SVG, ilustrações de softwares como Illustrator</li>
+    </ul>
+    <p>
+      Recomendada para logotipos, ícones e infográficos animados. Pode ser convertida em matricial para exportação, mas perde a capacidade de escala infinita após o raster.
+    </p>
+  </div>
+
+  <!-- Vídeo Digital -->
+  <div class="destaque">
+    <h2>🎬 3. Vídeo Digital</h2>
+    <p>
+      Um vídeo digital é uma sequência de imagens exibidas rapidamente.<br>
+      <strong>Quadros por segundo (FPS):</strong> número de imagens exibidas a cada segundo.<br>
+      Quanto maior o FPS, mais suave o movimento.
+    </p>
+    <p>
+      <strong>Resolução:</strong> determina o tamanho da imagem (HD, Full HD, 4K). A proporção 16:9 domina transmissões online, enquanto telas verticais (9:16) são comuns em redes sociais.
+    </p>
+    <p>
+      <strong>Codecs e contêineres:</strong> H.264 e H.265 (HEVC) comprimem o vídeo; formatos como MP4, MOV e MKV funcionam como “caixas” que guardam o codec de vídeo, o áudio e legendas.
+    </p>
+    <ul>
+      <li><strong>Pré-produção:</strong> roteiro, storyboard e escolha de equipamentos.</li>
+      <li><strong>Produção:</strong> captura dos planos com iluminação e áudio consistentes.</li>
+      <li><strong>Pós:</strong> edição, correção de cor e exportação com o bitrate adequado ao destino.</li>
+    </ul>
+    <p>
+      Plataformas de streaming usam compressão adaptativa para entregar diferentes qualidades conforme a velocidade de conexão do usuário.
+    </p>
+  </div>
+
+  <!-- Animação -->
+  <div class="destaque">
+    <h2>🎞️ 4. Animação</h2>
+    <p>
+      A animação pode ser feita de formas diferentes. A mais clássica é a <strong>animação quadro a quadro</strong>, onde cada imagem tem uma pequena mudança em relação à anterior, criando a sensação de movimento.
+    </p>
+    <p>
+      Também existem <strong>animações 3D</strong> e outras técnicas modernas.
+    </p>
+    <p>
+      Outras abordagens incluem <em>stop motion</em> (fotografar objetos físicos), <em>cut-out</em> (recortes digitais ou de papel) e <em>motion graphics</em> focados em tipografia e elementos abstratos para vídeos educacionais.
+    </p>
+    <ul>
+      <li><strong>Keyframes:</strong> definem poses principais; o software interpola os quadros intermediários para gerar fluidez.</li>
+      <li><strong>Rigging:</strong> cria “esqueletos” virtuais que facilitam a animação de personagens 2D ou 3D.</li>
+      <li><strong>Exportação:</strong> GIFs, spritesheets, vídeos em MP4 ou animações vetoriais (Lottie/SVG) atendem a diferentes plataformas.</li>
+    </ul>
+  </div>
+
+  <!-- Bitrate -->
+  <div class="destaque">
+    <h2>📡 5. Bitrate</h2>
+    <p>
+      Bitrate é a quantidade de dados por segundo em um áudio ou vídeo.<br>
+      Bitrates maiores geralmente significam qualidade melhor — e arquivos maiores.
+    </p>
+    <ul>
+      <li><strong>CBR (Constant Bit Rate):</strong> mantém a mesma taxa durante todo o arquivo, facilitando transmissões previsíveis.</li>
+      <li><strong>VBR (Variable Bit Rate):</strong> ajusta a taxa conforme a complexidade do conteúdo, otimizando qualidade e tamanho.</li>
+      <li><strong>ABR e streaming adaptativo:</strong> sistemas como HLS e DASH variam a qualidade em tempo real para evitar travamentos.</li>
+    </ul>
+    <p>
+      Balancear bitrate, resolução e codec é essencial: uma aula gravada para celulares pode usar 2–3 Mbps em 720p, enquanto vídeos 4K exigem taxas acima de 15 Mbps para preservar detalhes.
+    </p>
+  </div>
+
+  <!-- Mídias Essenciais -->
+  <div class="destaque">
+    <h2>🧩 6. As Mídias Essenciais da Multimídia</h2>
+    <p>Um sistema multimídia trabalha com seis mídias principais:</p>
+    <ul>
+      <li><strong>Texto:</strong> apresenta conceitos, legendas e instruções passo a passo.</li>
+      <li><strong>Imagem:</strong> fotos e ilustrações que contextualizam o tema.</li>
+      <li><strong>Áudio:</strong> narrações, efeitos sonoros e trilhas que sustentam a mensagem.</li>
+      <li><strong>Vídeo:</strong> demonstrações práticas e storytelling.</li>
+      <li><strong>Animação:</strong> simplifica processos complexos e dá dinamismo.</li>
+      <li><strong>Gráficos:</strong> tabelas, infográficos e dashboards que evidenciam dados.</li>
+    </ul>
+    <p>
+      Modelos 3D interativos, por exemplo, não fazem parte dessa lista básica.
+    </p>
+    <p>
+      Projetos educacionais costumam combinar esses elementos com interatividade (botões, quizzes) para criar experiências de <em>hipermídia</em>, onde o usuário escolhe o caminho de aprendizado.
+    </p>
+  </div>
+
+  <!-- Final -->
+  <div class="destaque">
+    <h2>📝 Pronto para o Quiz?</h2>
+    <p>
+      Agora que você entendeu os principais conceitos, já está preparado para testar seus conhecimentos!<br>
+      Assista ao vídeo, revise este material e, quando estiver pronto, siga para o quiz final.
+    </p>
+    <video controls style="max-width:100%; border-radius:10px; margin-top:15px;">
+      <source src="video/video.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo.
+    </video>
+    <p><strong>Boa sorte — e ótimo aprendizado!</strong></p>
+  </div>
+</main>
+
+
+<div data-include="footer.html"></div>
+
+</body>
+</html>

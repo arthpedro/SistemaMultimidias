@@ -1,0 +1,454 @@
+/* ============================
+   RESET E PADRONIZAÇÃO BÁSICA
+=============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ============================
+         HEADER E MENU
+=============================== */
+header {
+    background: #69aee0;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.25);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #ffffff20; /* leve transparência */
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: #ffffff40;
+  color: #ffe;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+nav ul li a.active {
+  background: #fff;
+  color: #145a89;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* ============================
+            HERO
+=============================== */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to bottom right, #0a3d62, #1e6fa8);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    text-align: center;
+}
+
+/* ============================
+      SEÇÕES DE CONTEÚDO
+=============================== */
+.content, .quiz-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.1);
+}
+
+.content h2, .quiz-container h2 {
+    color: #0a3d62;
+    margin-bottom: 15px;
+}
+
+.content h3 {
+    margin-top: 20px;
+    color: #145a89;
+}
+
+.content ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* ============================
+           ÁUDIO E EXEMPLOS
+=============================== */
+audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+/* Animação de onda */
+.wave {
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(90deg, #3fa9f5, #0066cc);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.wave::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.4) 0px,
+        rgba(255,255,255,0.4) 10px,
+        transparent 10px,
+        transparent 20px
+    );
+    animation: waveMove 2s linear infinite;
+}
+
+@keyframes waveMove {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ============================
+              QUIZ
+=============================== */
+#opcoes button, .quiz-option {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: box-shadow .18s ease, transform .12s ease, background .12s ease;
+    font-size: 1rem;
+    text-align: left;
+}
+
+#opcoes button:hover, .quiz-option:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(13,30,60,0.06);
+}
+
+/* 🎯 ESTILO FINAL DA OPÇÃO SELECIONADA */
+.quiz-option.selected {
+    background-color: #e7f8ff;   /* azul claro suave */
+    border: 2px solid #4eb5e6;   /* destaque azul */
+    color: #00354d;              /* texto mais forte */
+    box-shadow: 0 12px 30px rgba(30,111,191,0.10);
+}
+
+/* controles (voltar + proxima) */
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    align-items: center;
+}
+
+.controls .btn {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    border: 0;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+
+/* botão Próxima (primário) */
+#proxima {
+    background: #145a89;
+    color: white;
+    border: none;
+    font-size: 1rem;
+}
+
+#proxima:hover { background: #0a3d62; transform: translateY(-2px); }
+
+#proxima[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* botão Voltar (secundário) */
+#voltar {
+    background: #fff;
+    color: #145a89;
+    border: 1px solid rgba(20,90,137,0.12);
+}
+
+#voltar:hover {
+    background: #f0f7fb;
+    transform: translateY(-2px);
+}
+
+/* botão Reiniciar (final) */
+#reiniciar {
+    margin-top: 14px;
+    display: none;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #0a3d62;
+    color: #fff;
+    border: 0;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#reiniciar:hover {
+    background: #08304a;
+    transform: translateY(-2px);
+}
+
+/* resultado */
+#resultado {
+    margin-top: 16px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #064e3b;
+}
+
+/* helper */
+.hidden { display: none !important; }
+
+/* ============================
+            FOOTER
+=============================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    background: #0a3d62;
+    color: #fff;
+}
+
+/* Botão de opção normal */
+.opcao-btn {
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    padding: 12px 18px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    transition: 0.3s;
+}
+
+/* Ao passar o mouse */
+.opcao-btn:hover {
+    background-color: #f4f4f4;
+}
+
+/* Quando a alternativa for selecionada */
+.opcao-selecionada {
+    background-color: #d6ecff !important;   /* azul bem claro */
+    border-color: #4ea8ff !important;
+}
+
+.opcao-certa {
+    background-color: #d1fae5 !important;
+    border-color: #059669 !important;
+    color: #065f46;
+}
+
+.opcao-errada {
+    background-color: #fee2e2 !important;
+    border-color: #dc2626 !important;
+    color: #7f1d1d;
+}
+
+/* Quando já respondeu (evita hover mudar o visual) */
+.opcao-bloqueada {
+    cursor: default;
+    opacity: 0.7;
+}
+
+
+/* ============================
+          RESPONSIVIDADE
+=============================== */
+@media (max-width: 700px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .content, .quiz-container {
+        padding: 20px;
+    }
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo {
+    height: 150px;   /* ajuste a altura conforme necessário */
+    width: auto;    /* mantém a proporção da imagem */
+}
+/* ============================
+   ESTILO ESPECÍFICO PARA APRENDIZADO
+=============================== */
+
+/* Container principal */
+.content.guia-estudo {
+    max-width: 950px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0px 6px 14px rgba(0,0,0,0.08);
+}
+
+/* Título principal */
+.content.guia-estudo h2 {
+    color: #0a3d62;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    padding-left: 10px;
+}
+
+/* Subtítulos */
+.content.guia-estudo h3 {
+    color: #145a89;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+/* Parágrafos */
+.content.guia-estudo p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+/* Listas */
+.content.guia-estudo ul {
+    margin: 10px 0 20px 20px;
+    padding-left: 15px;
+}
+
+.content.guia-estudo ul li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+/* Destaques visuais para blocos */
+.destaque {
+    background: #f0f7fb;
+    border-left: 5px solid #4eb5e6;
+    padding: 12px 16px;
+    margin: 18px 0;
+    border-radius: 8px;
+}
+
+/* Ícones maiores nos títulos */
+.content.guia-estudo h2::before,
+.content.guia-estudo h3::before {
+    margin-right: 6px;
+}
+
+/* Seção final (quiz) */
+.quiz-call {
+    background: #e7f8ff;
+    border: 2px dashed #4eb5e6;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.quiz-intro {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.btn.iniciar-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #145a89;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn.iniciar-btn:hover {
+  background: #0a3d62;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(13,30,60,0.12);
+}
+
+.padding {
+    display: flex;
+
+}
+
+.padding img {
+
+    padding: 50px;
+
+
+}
